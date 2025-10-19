@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi Anemia - Interaktif</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F5F5F5; /* Soft white */
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #FFB6C1; /* Pink */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 2em;
+        }
+        nav {
+            background-color: #87CEEB; /* Biru */
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #333;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #FFB6C1; /* Pink */
+        }
+        .section {
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 800px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .section h2 {
+            color: #FFB6C1; /* Pink */
+            border-bottom: 2px solid #87CEEB; /* Biru */
+            padding-bottom: 10px;
+        }
+        .image {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            margin: 10px auto;
+            display: block;
+            border-radius: 10px;
+        }
+        button {
+            background-color: #87CEEB; /* Biru */
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        button:hover {
+            background-color: #FFB6C1; /* Pink */
+        }
+        #quiz {
+            display: none;
+        }
+        .question {
+            margin-bottom: 20px;
+        }
+        .options {
+            display: flex;
+            flex-direction: column;
+        }
+        .option {
+            margin: 5px 0;
+            padding: 10px;
+            background-color: #F5F5F5;
+            border: 1px solid #87CEEB; /* Biru */
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .option:hover {
+            background-color: #FFB6C1; /* Pink */
+        }
+        .correct {
+            background-color: #87CEEB; /* Biru */
+        }
+        .incorrect {
+            background-color: #FFB6C1; /* Pink */
+        }
+        #score {
+            font-size: 1.5em;
+            color: #87CEEB; /* Biru */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        Edukasi Anemia - Belajar dengan Menyenangkan!
+    </header>
+    <nav>
+        <a href="#pengertian">Pengertian</a>
+        <a href="#penyebab">Penyebab</a>
+        <a href="#gejala">Gejala</a>
+        <a href="#pencegahan">Pencegahan</a>
+        <a href="#penanganan">Penanganan</a>
+        <a href="#quiz" onclick="showQuiz()">Game Kuis</a>
+    </nav>
+
+    <div id="content">
+        <section id="pengertian" class="section">
+            <h2>Pengertian Anemia</h2>
+            <img src="https://via.placeholder.com/400x200?text=Ilustrasi+Anemia" alt="Ilustrasi Anemia" class="image">
+            <p>Anemia adalah kondisi medis di mana tubuh kekurangan sel darah merah yang sehat atau hemoglobin (protein yang membawa oksigen). Hal ini menyebabkan tubuh tidak mendapatkan cukup oksigen, sehingga menyebabkan kelelahan dan gejala lainnya. Anemia bisa ringan hingga berat, dan sering terjadi pada wanita hamil, anak-anak, atau orang dengan diet kurang seimbang.</p>
+            <p>Fakta menarik: Sekitar 1,62 miliar orang di dunia menderita anemia, menurut WHO.</p>
+            <button onclick="nextSection('penyebab')">Selanjutnya: Penyebab</button>
+        </section>
+
+        <section id="penyebab" class="section">
+            <h2>Penyebab Anemia</h2>
+            <img src="https://via.placeholder.com/400x200?text=Penyebab+Anemia" alt="Penyebab Anemia" class="image">
+            <p>Anemia bisa disebabkan oleh berbagai faktor:</p>
+            <ul>
+                <li><strong>Kekurangan nutrisi:</strong> Kurang zat besi, vitamin B12, asam folat, atau vitamin C.</li>
+                <li><strong>Penyakit kronis:</strong> Seperti penyakit ginjal, kanker, atau penyakit autoimun.</li>
+                <li><strong>Kehilangan darah:</strong> Akibat menstruasi berat, luka, atau operasi.</li>
+                <li><strong>Genetik:</strong> Seperti anemia sel sabit atau talasemia.</li>
+                <li><strong>Faktor lain:</strong> Infeksi parasit (misalnya malaria) atau penggunaan obat tertentu.</li>
+            </ul>
+            <p>Tips: Periksa diet harian Anda untuk memastikan asupan nutrisi yang cukup.</p>
+            <button onclick="nextSection('gejala')">Selanjutnya: Gejala</button>
+        </section>
+
+        <section id="gejala" class="section">
+            <h2>Gejala Anemia</h2>
+            <img src="https://via.placeholder.com/400x200?text=Gejala+Anemia" alt="Gejala Anemia" class="image">
+            <p>Gejala anemia bisa bervariasi tergantung tingkat keparahannya:</p>
+            <ul>
+                <li>Kelelahan dan kelemahan yang berlebihan.</li>
+                <li>Pusing atau pingsan.</li>
+                <li>Kulit pucat atau kekuningan.</li>
+                <li>Detak jantung cepat atau sesak napas.</li>
+                <li>Rambut rontok atau kuku rapuh.</li>
+                <li>Sulit berkonsentrasi atau sakit kepala.</li>
+            </ul>
+            <p>Jika Anda mengalami gejala ini, segera konsultasikan dengan dokter untuk diagnosis yang tepat.</p>
+            <button onclick="nextSection('pencegahan')">Selanjutnya: Pencegahan</button>
+        </section>
+
+        <section id="pencegahan" class="section">
+            <h2>Pencegahan Anemia</h2>
+            <img src="https://via.placeholder.com/400x200?text=Pencegahan+Anemia" alt="Pencegahan Anemia" class="image">
+            <p>Anemia bisa dicegah dengan pola hidup sehat:</p>
+            <ul>
+                <li>Makan makanan kaya zat besi: Daging merah, bayam, kacang-kacangan, dan biji-bijian.</li>
+                <li>Asupan vitamin: Vitamin B12 dari daging, susu, dan telur; asam folat dari sayuran hijau.</li>
+                <li>Minum vitamin C: Membantu penyerapan zat besi (misalnya dari jeruk atau stroberi).</li>
+                <li>Rutin cek kesehatan: Terutama untuk wanita hamil atau orang dengan risiko tinggi.</li>
+                <li>Hindari kebiasaan buruk: Seperti merokok atau minum alkohol berlebihan.</li>
+            </ul>
+            <p>Contoh menu harian: Sarapan dengan oatmeal dan jus jeruk, makan siang dengan salad bayam dan ayam.</p>
+            <button onclick="nextSection('penanganan')">Selanjutnya: Penanganan</button>
+        </section>
+
+        <section id="penanganan" class="section">
+            <h2>Penanganan Anemia</h2>
+            <img src="https://via.placeholder.com/400x200?text=Penanganan+Anemia" alt="Penanganan Anemia" class="image">
+            <p>Penanganan anemia tergantung pada penyebabnya:</p>
+            <ul>
+                <li><strong>Suplemen:</strong> Zat besi, vitamin B12, atau folat.</li>
+                <li><strong>Perubahan diet:</strong> Tingkatkan asupan makanan kaya nutrisi.</li>
+                <li><strong>Obat:</strong> Untuk anemia akibat penyakit kronis atau infeksi.</li>
+                <li><strong>Transfusi darah:</strong> Dalam kasus anemia berat.</li>
+                <li><strong>Pengobatan penyebab utama:</strong> Seperti mengobati infeksi atau penyakit ginjal.</li>
+            </ul>
+            <p>Pantau kemajuan dengan tes darah rutin. Jika gejala tidak membaik, konsultasikan dokter.</p>
+            <button onclick="showQuiz()">Sekarang Main Game Kuis!</button>
+        </section>
+    </div>
+
+    <div id="quiz" class="section">
+        <h2>Game Kuis Anemia</h2>
+        <p>Jawab pertanyaan berikut untuk menguji pengetahuan Anda! Pilih makanan yang baik untuk anemia atau jawab pertanyaan lainnya.</p>
+        <div id="questions">
+            <div class="question">
+                <p>1. Makanan apa yang kaya zat besi untuk mencegah anemia?</p>
+                <div class="options">
+                    <div class="option" onclick="checkAnswer(this, 'correct')">Bayam</div>
+                    <div class="option" onclick="checkAnswer(this, 'incorrect')">Kentang goreng</div>
+                    <div class="option" onclick="checkAnswer(this, 'incorrect')">Es krim</div>
+                </div>
+            </div>
+            <div class="question">
+                <p>2. Gejala utama anemia adalah?</p>
+                <div class="options">
+                    <div class="option" onclick="checkAnswer(this, 'correct')">Kelelahan</div>
+                    <div class="option" onclick="checkAnswer(this, 'incorrect')">Sakit gigi</div>
+                    <div class="option" onclick="checkAnswer(this, 'incorrect')">Demam tinggi</div>
+                </div>
+            </div>
+            <div class="question">
+                <p>3. Vitamin apa yang membantu penyerapan zat besi?</p>
+                <div class="options">
+                    <div class="option" onclick="checkAnswer(this, 'correct')">Vitamin C</div>
+                    <div class="option" onclick="checkAnswer(this, 'incorrect')">Vitamin A</div>
+                    <div class="option" onclick="checkAnswer(this, 'incorrect')">Vitamin D</div>
+                </div>
+            </div>
+            <div class="question">
+                <p>4. Penyebab anemia yang umum adalah kekurangan?</p>
+                <div class="options">
+                    <div class="option" onclick="checkAnswer(this, 'correct')">Zat besi</div>
+                    <div class="option" onclick="checkAnswer(this, 'incorrect')">Protein</div>
+                    <div class="option" onclick="checkAnswer(this, 'incorrect')">Karbohidrat</div>
+                </div>
+            </div>
+            <div class="question">
+                <p>5. Makanan apa yang baik untuk anemia selain bayam?</p>
+                <div class="options">
+                    <div class="option" onclick="checkAnswer(this, 'correct')">Daging merah</div>
+                    <div class="option" onclick="checkAnswer(this, 'incorrect')">Roti putih</div>
+                    <div class="option" onclick="checkAnswer(this, 'incorrect')">Minuman soda</div>
+                </div>
+            </div>
+        </div>
+        <p id="score">Skor Anda: 0/5</p>
+        <button onclick="resetQuiz()">Main Lagi</button>
+    </div>
+
+    <script>
+        let score = 0;
+        let answered = 0;
+
+        function nextSection(sectionId) {
+            document.querySelectorAll('.section').forEach(sec => sec.style.display = 'none');
+            document.getElementById(sectionId).style.display = 'block';
+        }
+
+        function showQuiz() {
+            document.getElementById('content').style.display = 'none';
+            document.getElementById('quiz').style.display = 'block';
+        }
+
+        function checkAnswer(option, isCorrect) {
+            if (option.classList.contains('correct') || option.classList.contains('incorrect')) return;
+            if (isCorrect === 'correct') {
+                option.classList.add('correct');
+                score++;
+            } else {
+                option.classList.add('incorrect');
+            }
+            answered++;
+            document.getElementById('score').textContent = `Skor Anda: ${score}/${answered}`;
+        }
+
+        function resetQuiz() {
+            score = 0;
+            answered = 0;
+            document.querySelectorAll('.option').forEach(opt => {
+                opt.classList.remove('correct', 'incorrect');
+            });
+            document.getElementById('score').textContent = 'Skor Anda: 0/5';
+        }
+    </script>
+</body>
+</html>
